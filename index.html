@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laporan Implementasi ADDIE — Pembelajaran PAI | SMPN 2 Margaasih</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- TOP NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#dashboard" class="brand" data-target="dashboard">
+        <span class="brand-badge">ADDIE</span>
+        <span class="brand-text">Laporan PAI</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka Menu Navigasi">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <button class="nav-link active" data-target="dashboard">Dashboard</button>
+        <button class="nav-link" data-target="profil">Profil Pembuat</button>
+        <button class="nav-link" data-target="lokasi">Lokasi Implementasi</button>
+
+        <!-- Dropdown 5 Tahap ADDIE -->
+        <div class="nav-dropdown" id="addieDropdown">
+          <button class="nav-link dropdown-trigger" id="addieTrigger" type="button">
+            Implementasi ADDIE <span class="chevron">▾</span>
+          </button>
+          <div class="dropdown-menu">
+            <button class="dropdown-item" data-target="analyze">1. Analyze (Analisis)</button>
+            <button class="dropdown-item" data-target="design">2. Design (Perancangan)</button>
+            <button class="dropdown-item" data-target="development">3. Development (Pengembangan)</button>
+            <button class="dropdown-item" data-target="implementation">4. Implementation (Implementasi)</button>
+            <button class="dropdown-item" data-target="evaluation">5. Evaluation (Evaluasi)</button>
+          </div>
+        </div>
+
+        <button class="nav-link" data-target="wawancara">Rekap Wawancara</button>
+        <button class="nav-link" data-target="dokumentasi">Dokumentasi</button>
+        <button class="nav-link" data-target="lampiran">Lampiran</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="main-wrapper">
+
+    <!-- 1. HOME / DASHBOARD -->
+    <section id="dashboard" class="page-section active">
+      <div class="hero-card">
+        <p class="eyebrow">Laporan Pengembangan & Implementasi Media Pembelajaran</p>
+        <h1>Implementasi Model ADDIE pada Mata Pelajaran Pendidikan Agama Islam (PAI) di SMPN 2 Margaasih</h1>
+        <p class="lead">
+          Dokumentasi sistematis tahapan <strong>Analyze, Design, Development, Implementation,</strong> dan <strong>Evaluation</strong> dalam merancang serta mengujicobakan media pembelajaran interaktif berbasis presentasi digital dan gim kuis memori kartu pada jenjang Sekolah Menengah Pertama.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-target="analyze">Mulai Telusuri Tahap ADDIE</button>
+          <button class="btn btn-outline" data-target="wawancara">Tonton Rekap Wawancara</button>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-label">Lokasi Mitra</span>
+          <strong class="stat-value">SMPN 2 Margaasih</strong>
+          <span class="stat-sub">Kabupaten Bandung, Jawa Barat</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Narasumber Guru PAI</span>
+          <strong class="stat-value">3 Pendidik</strong>
+          <span class="stat-sub">Jenjang Kelas 7, 8, dan 9 (31 Rombel)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Kelas Uji Coba</span>
+          <strong class="stat-value">Kelas 9A</strong>
+          <span class="stat-sub">Sesi Pagi (Pukul 10.00 – 11.00 WIB)</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Luaran Media Ajar</span>
+          <strong class="stat-value">Presentasi & Gim</strong>
+          <span class="stat-sub">Slide Interaktif & Kuis Memori 15 Kartu</span>
+        </div>
+      </div>
+
+      <div class="section-block">
+        <div class="block-header">
+          <h2>Navigasi Cepat Tahapan ADDIE</h2>
+          <p>Pilih salah satu tahapan di bawah ini untuk melihat rincian proses dan temuan lapangan.</p>
+        </div>
+        <div class="addie-cards">
+          <div class="addie-card" data-target="analyze">
+            <span class="step-num">01</span>
+            <h3>Analyze</h3>
+            <p>Analisis kurikulum Merdeka, alokasi 3 JP/minggu, karakter siswa, sarana ruang media, dan kebutuhan ajar.</p>
+          </div>
+          <div class="addie-card" data-target="design">
+            <span class="step-num">02</span>
+            <h3>Design</h3>
+            <p>Perancangan alur materi kelas 9, skenario pembelajaran bebas-gawai wajib, dan mekanik kuis memori 15 kartu.</p>
+          </div>
+          <div class="addie-card" data-target="development">
+            <span class="step-num">03</span>
+            <h3>Development</h3>
+            <p>Produksi salindia materi interaktif dan penyusunan gim kartu memori berbasis Canva AI beserta validasi kesiapan.</p>
+          </div>
+          <div class="addie-card" data-target="implementation">
+            <span class="step-num">04</span>
+            <h3>Implementation</h3>
+            <p>Penerapan langsung di kelas 9A pada jadwal piket pagi hari Rabu bersama guru pamong mata pelajaran PAI.</p>
+          </div>
+          <div class="addie-card" data-target="evaluation">
+            <span class="step-num">05</span>
+            <h3>Evaluation</h3>
+            <p>Evaluasi efektivitas media terhadap fokus belajar siswa, keterbatasan sarana kelas, dan rekomendasi pengembangan.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PROFIL PEMBUAT -->
+    <section id="profil" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Identitas Penyusun Laporan</p>
+        <h1>Profil Pembuat</h1>
+      </div>
+
+      <div class="profile-card">
+        <img src="assets/profil.jpeg" alt="Foto Profil Indra Riskiah" class="profile-photo" />
+        <div class="profile-info">
+          <h2>Indra Riskiah</h2>
+          <p class="profile-role">Mahasiswa Program Studi Ilmu Pendidikan Agama Islam (IPAI)</p>
+          <table class="info-table">
+            <tbody>
+              <tr>
+                <th>Nama Lengkap</th>
+                <td>Indra Riskiah</td>
+              </tr>
+              <tr>
+                <th>Nomor Induk Mahasiswa (NIM)</th>
+                <td>2405011</td>
+              </tr>
+              <tr>
+                <th>Program Studi</th>
+                <td>Ilmu Pendidikan Agama Islam (IPAI)</td>
+              </tr>
+              <tr>
+                <th>Fakultas / Universitas</th>
+                <td>FPIPS — Universitas Pendidikan Indonesia (UPI)</td>
+              </tr>
+              <tr>
+                <th>Mata Kuliah</th>
+                <td>Literasi TIK dan Media Pembelajaran</td>
+              </tr>
+              <tr>
+                <th>Fokus Pengembangan</th>
+                <td>Media Pembelajaran Digital Interaktif & Gim Edukasi PAI</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="dashboard">← Kembali ke Dashboard</button>
+        <button class="btn btn-primary" data-target="lokasi">Lanjut ke Lokasi Implementasi →</button>
+      </div>
+    </section>
+
+    <!-- 3. LOKASI IMPLEMENTASI -->
+    <section id="lokasi" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Profil Satuan Pendidikan Mitra</p>
+        <h1>Lokasi Implementasi</h1>
+      </div>
+
+      <div class="content-card">
+        <h2>SMPN 2 Margaasih</h2>
+        <p>
+          Kegiatan observasi awal, wawancara mendalam bersama guru mata pelajaran Pendidikan Agama Islam dan Budi Pekerti (PABP/PAI), serta uji coba implementasi media pembelajaran dilaksanakan di <strong>SMPN 2 Margaasih</strong>, Kabupaten Bandung, Jawa Barat.
+        </p>
+
+        <div class="two-col-grid">
+          <div class="sub-card">
+            <h3>Kondisi Akademik & Rombongan Belajar</h3>
+            <ul class="clean-list">
+              <li><strong>Kurikulum:</strong> Kurikulum Merdeka dengan pendekatan pembelajaran aktif berpusat pada siswa (<em>student-centered / deep learning</em>).</li>
+              <li><strong>Alokasi Waktu:</strong> 3 Jam Pelajaran (3 JP) per minggu untuk setiap kelas.</li>
+              <li><strong>Sebaran Rombel PAI:</strong> Total 31 rombongan belajar yang diampu oleh 3 guru PAI:
+                <ul>
+                  <li>Kelas 7: 11 rombel (33 JP/minggu) — <strong>Bu Ami</strong></li>
+                  <li>Kelas 8: 10 rombel (30 JP/minggu) — <strong>Bu Yulian</strong></li>
+                  <li>Kelas 9: 10 rombel (30 JP/minggu) — <strong>Bu Santika</strong></li>
+                </ul>
+              </li>
+              <li><strong>Sistem Jadwal:</strong> Pembagian sesi masuk pagi dan siang (khusus kelas 9 terbagi 5 kelas pagi dan 5 kelas siang).</li>
+            </ul>
+          </div>
+
+          <div class="sub-card">
+            <h3>Sarana Prasarana & Karakteristik Peserta Didik</h3>
+            <ul class="clean-list">
+              <li><strong>Fasilitas Proyektor & Ruang Media:</strong> Proyektor (Infocus) tidak terpasang permanen di tiap kelas sehingga guru bergantian meminjam atau memesan jadwal Ruang Media melalui tautan pendataan sarana.</li>
+              <li><strong>Konektivitas Internet:</strong> Jaringan Wi-Fi terpusat stabil di area sekitar ruang guru, sementara jangkauan ke ruang-ruang kelas bagian dalam cenderung terbatas.</li>
+              <li><strong>Akses Perangkat Siswa:</strong> Latar belakang ekonomi siswa beragam; tidak semua siswa memiliki ponsel pribadi atau kuota internet, sehingga penggunaan gawai di kelas bersifat opsional dan terkendali.</li>
+              <li><strong>Dinamika Belajar:</strong> Siswa sangat responsif terhadap media visual, permainan interaktif, dan aktivitas gerak, namun rentan mengantuk pada jam pelajaran siang setelah istirahat/makan siang.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="profil">← Profil Pembuat</button>
+        <button class="btn btn-primary" data-target="analyze">Tahap 1: Analyze →</button>
+      </div>
+    </section>
+
+    <!-- 4A. ADDIE - ANALYZE -->
+    <section id="analyze" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Implementasi ADDIE — Tahap 01</p>
+        <h1>Analyze (Analisis Kebutuhan & Karakteristik)</h1>
+      </div>
+
+      <div class="content-card">
+        <p>
+          Tahap analisis dilakukan melalui wawancara terstruktur bersama ketiga guru PAI SMPN 2 Margaasih (<strong>Bu Ami</strong>, <strong>Bu Yulian</strong>, dan <strong>Bu Santika</strong>) untuk memetakan kebutuhan riil di lapangan sebelum merancang media pembelajaran.
+        </p>
+
+        <div class="three-col-grid">
+          <div class="sub-card">
+            <h3>1. Analisis Kurikulum & Materi</h3>
+            <p>
+              Sekolah menerapkan <strong>Kurikulum Merdeka</strong> dengan alokasi 3 JP per minggu. Materi PAI menuntut keseimbangan antara pemahaman konsep abstrak (akidah, etika pergaulan, iman kepada hari akhir), literasi Al-Qur'an, dan praktik ibadah nyata (salat, wudu, perawatan jenazah, kurban).
+            </p>
+          </div>
+          <div class="sub-card">
+            <h3>2. Analisis Karakteristik Siswa</h3>
+            <p>
+              Sebagian siswa membantu orang tua bekerja sepulang sekolah sehingga kelelahan pada jam siang. Di samping itu, kemampuan membaca Al-Qur'an siswa beragam (sebagian masih tahap Iqro/huruf hijaiyah karena jadwal sekolah siang mengurangi waktu mengaji sore).
+            </p>
+          </div>
+          <div class="sub-card">
+            <h3>3. Analisis Infrastruktur & Media</h3>
+            <p>
+              Guru telah memanfaatkan ceramah variatif, demonstrasi, kartu soal tempel, YouTube, dan proyektor. Namun, keterbatasan jumlah proyektor, sinyal Wi-Fi kelas, serta tidak meratanya kepemilikan HP siswa menuntut media digital yang <strong>ringan, visual, dan dapat dimainkan bersama secara klasikal</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="callout-box">
+          <strong>Kesimpulan Analisis Kebutuhan:</strong> Diperlukan media pembelajaran digital yang mampu menggabungkan penyampaian materi terstruktur dengan aktivitas permainan interaktif yang memicu fokus siswa, tanpa membebani kuota internet atau mewajibkan seluruh siswa membawa ponsel pribadi.
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="lokasi">← Lokasi Implementasi</button>
+        <button class="btn btn-primary" data-target="design">Tahap 2: Design →</button>
+      </div>
+    </section>
+
+    <!-- 4B. ADDIE - DESIGN -->
+    <section id="design" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Implementasi ADDIE — Tahap 02</p>
+        <h1>Design (Perancangan Media & Skenario)</h1>
+      </div>
+
+      <div class="content-card">
+        <p>
+          Berdasarkan kesepakatan dengan guru pamong kelas 9 (<strong>Bu Santika</strong>), implementasi difokuskan pada <strong>Kelas 9A</strong> pada hari Rabu sesi pagi (pukul 10.00–11.00 WIB, sebelum pembagian program Makan Bergizi Gratis/MBG) agar kondisi kognitif siswa berada pada titik optimal.
+        </p>
+
+        <div class="two-col-grid">
+          <div class="sub-card">
+            <h3>Rancangan Struktur Media Ajar</h3>
+            <ul class="clean-list">
+              <li><strong>Komponen 1 — Salindia Presentasi Interaktif:</strong> Dirancang dengan tata letak visual bersih, poin ringkas berbasis infografis, dan ilustrasi kontekstual agar mudah dipahami dalam waktu ±20 menit penyampaian inti.</li>
+              <li><strong>Komponen 2 — Gim Kuis Memori 15 Kartu:</strong> Dirancang sebagai evaluasi formatif berbasis permainan mencocokkan dan menjawab pertanyaan kartu secara berkelompok maupun bergiliran di depan kelas.</li>
+            </ul>
+          </div>
+          <div class="sub-card">
+            <h3>Skenario Pelaksanaan di Kelas (60 Menit)</h3>
+            <ul class="clean-list">
+              <li><strong>Pembukaan & Apersepsi (10 Menit):</strong> Pengkondisian kelas, doa bersama, dan penyampaian tujuan pembelajaran.</li>
+              <li><strong>Penyampaian Materi Visual (20 Menit):</strong> Eksplorasi konsep melalui salindia interaktif dengan metode tanya jawab aktif.</li>
+              <li><strong>Sesi Gim Kuis Memori Kartu (25 Menit):</strong> Siswa berpartisipasi membuka kartu nomor 1–15 pada layar utama dan menjawab tantangan materi secara kompetitif.</li>
+              <li><strong>Refleksi & Penutup (5 Menit):</strong> Penguatan kesimpulan materi dan umpan balik singkat siswa.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="analyze">← Tahap 1: Analyze</button>
+        <button class="btn btn-primary" data-target="development">Tahap 3: Development →</button>
+      </div>
+    </section>
+
+    <!-- 4C. ADDIE - DEVELOPMENT -->
+    <section id="development" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Implementasi ADDIE — Tahap 03</p>
+        <h1>Development (Pengembangan Produk Media)</h1>
+      </div>
+
+      <div class="content-card">
+        <p>
+          Pada tahap pengembangan, rancangan dituangkan menjadi produk media ajar siap pakai yang dioptimalkan untuk tampilan layar proyektor kelas maupun perangkat komputasi standar.
+        </p>
+
+        <div class="two-col-grid">
+          <div class="sub-card">
+            <h3>1. Pengembangan Presentasi Pembelajaran</h3>
+            <ul class="clean-list">
+              <li>Menyusun kerangka materi PAI kelas 9 ke dalam bagian-bagian visual yang padat dan tidak bertele-tele (anti-wall of text).</li>
+              <li>Menggunakan kontras warna yang jelas agar tulisan tetap terbaca tajam meskipun diproyeksikan di ruangan kelas dengan pencahayaan alami siang hari.</li>
+            </ul>
+          </div>
+          <div class="sub-card">
+            <h3>2. Pengembangan Gim Memori 15 Kartu (Canva AI)</h3>
+            <ul class="clean-list">
+              <li>Membangun papan permainan interaktif berisi <strong>15 kartu bernomor</strong> menggunakan fitur interaktif <em>Canva AI</em>.</li>
+              <li>Setiap kartu memuat soal pemahaman konsep, studi kasus singkat, atau pertanyaan reflektif yang dapat dibuka secara langsung di layar utama.</li>
+              <li>Melakukan uji coba mandiri terhadap respons klik, keterbacaan teks soal, dan alur pergantian giliran pemain sebelum dibawa ke sekolah.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="design">← Tahap 2: Design</button>
+        <button class="btn btn-primary" data-target="implementation">Tahap 4: Implementation →</button>
+      </div>
+    </section>
+
+    <!-- 4D. ADDIE - IMPLEMENTATION -->
+    <section id="implementation" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Tahap 04 • Implementasi ADDIE</p>
+        <h1>Implementation (Penerapan Media)</h1>
+      </div>
+
+      <div class="content-card">
+        <span class="badge-tag">Penyesuaian Waktu Pelaksanaan</span>
+        <h2>Fokus Implementasi Satu Media: Gim Kuis Kartu Interaktif</h2>
+        <p>
+          Meskipun pada tahap pengembangan telah disiapkan dua jenis media pembelajaran (presentasi interaktif dan gim kuis kartu), pelaksanaan di kelas hanya menggunakan <strong>satu media saja yaitu gim kuis kartu</strong> karena keterbatasan alokasi waktu pembelajaran. Materi presentasi (PPT) tidak disampaikan, sehingga kegiatan langsung diarahkan ke sesi permainan kuis interaktif.
+        </p>
+      </div>
+
+      <div class="content-grid">
+        <div class="content-card">
+          <span class="badge-tag">Mekanisme Permainan</span>
+          <h3>Sistem Kompetisi 5 Soal (Laki-laki vs Perempuan)</h3>
+          <ul>
+            <li><strong>Perwakilan Kelompok:</strong> Kelas dibagi menjadi dua kubu berdasarkan gender, dengan mengirimkan perwakilan siswa laki-laki dan siswi perempuan untuk maju bertanding.</li>
+            <li><strong>Distribusi 5 Soal:</strong> Permainan dijalankan dengan format 5 soal utama—masing-masing perwakilan laki-laki dan perempuan mendapatkan <strong>2 soal giliran wajib</strong>, ditambah <strong>1 soal rebutan</strong> sebagai penentu akhir.</li>
+            <li><strong>Hasil Akhir Pertandingan:</strong> Sesi berlangsung kompetitif dan dimenangkan oleh <strong>perwakilan perempuan</strong>.</li>
+          </ul>
+        </div>
+
+        <div class="content-card">
+          <span class="badge-tag">Catatan Lapangan</span>
+          <h3>Dinamika Kelas Saat Kuis Berlangsung</h3>
+          <p>
+            Penggunaan 5 soal dengan format duel perwakilan terbukti menjaga tempo kelas tetap padat dan kondusif di tengah waktu yang terbatas. Siswa di bangku penonton ikut aktif memberikan dukungan kepada perwakilan kelompoknya masing-masing selama sesi soal wajib maupun soal rebutan.
+          </p>
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="development">← Development</button>
+        <button class="btn btn-primary" data-target="evaluation">Lanjut ke Evaluation →</button>
+      </div>
+    </section>
+
+    <!-- 4E. ADDIE - EVALUATION -->
+    <section id="evaluation" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Tahap 05 • Evaluasi ADDIE</p>
+        <h1>Evaluation (Evaluasi & Efektivitas)</h1>
+      </div>
+
+      <div class="content-card">
+        <span class="badge-tag">Temuan Utama Efektivitas Media</span>
+        <h2>Membangkitkan Semangat Kompetisi Melalui Rasa Harga Diri</h2>
+        <p>
+          Berdasarkan hasil observasi selama implementasi 5 soal kuis kartu antara perwakilan laki-laki dan perempuan, media pembelajaran berbasis kuis kompetitif ini terbukti <strong>sangat efektif dalam membangkitkan semangat kompetisi siswa</strong>. Munculnya <strong>rasa harga diri</strong> (self-esteem) untuk membawa nama baik kelompok gender masing-masing mendorong siswa untuk lebih fokus, serius memikirkan jawaban, dan antusias mengikuti jalannya pembelajaran.
+        </p>
+      </div>
+
+      <div class="content-grid">
+        <div class="content-card">
+          <span class="badge-tag">Evaluasi Pelaksanaan</span>
+          <h3>Kelebihan & Kendala Teknis</h3>
+          <ul>
+            <li><strong>Kelebihan:</strong> Format 5 soal (2 soal masing-masing kubu + 1 soal rebutan) sangat efisien untuk jam pelajaran singkat sekaligus memicu keterlibatan emosional dan daya saing positif siswa.</li>
+            <li><strong>Kendala:</strong> Keterbatasan durasi pertemuan membuat media presentasi (PPT) belum sempat ditampilkan sehingga penyampaian pengantar materi harus dipadatkan langsung ke dalam kuis.</li>
+          </ul>
+        </div>
+
+        <div class="content-card">
+          <span class="badge-tag">Rekomendasi Tindak Lanjut</span>
+          <h3>Opsi Strategis Pemilihan Media Pembelajaran</h3>
+          <p>
+            Dengan tingginya respons antusiasme dan dorongan kompetitif siswa, media gim kuis kartu ini layak dijadikan <strong>salah satu opsi utama dalam pemilihan media pembelajaran PAI</strong> ke depannya—terutama untuk sesi evaluasi pemahaman materi, penguatan daya ingat, maupun pencair suasana kelas (ice breaking edukatif).
+          </p>
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="implementation">← Implementation</button>
+        <button class="btn btn-primary" data-target="wawancara">Lanjut ke Rekap Wawancara →</button>
+      </div>
+    </section>
+
+    <!-- 5. REKAP WAWANCARA (YOUTUBE EMBED) -->
+    <section id="wawancara" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Dokumentasi Audio-Visual</p>
+        <h1>Rekap Wawancara Guru PAI</h1>
+      </div>
+
+      <div class="content-card">
+        <p>
+          Berikut adalah rekaman video rekapitulasi wawancara bersama ketiga guru Pendidikan Agama Islam SMPN 2 Margaasih (<strong>Bu Ami</strong>, <strong>Bu Yulian</strong>, dan <strong>Bu Santika</strong>) terkait pelaksanaan kurikulum, metode mengajar, kendala sarana, serta harapan pengembangan media ajar.
+        </p>
+
+        <div class="video-wrapper">
+          <iframe
+            src="https://www.youtube.com/embed/ylRlDKnxrZE?si=hb7Cw4lDFfnJx4RQ"
+            title="Rekap Wawancara Pembelajaran PAI SMPN 2 Margaasih"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div class="video-meta">
+          <span>Sumber Video: YouTube (<code>youtu.be/ylRlDKnxrZE</code>)</span>
+          <a href="https://youtu.be/ylRlDKnxrZE" target="_blank" rel="noopener noreferrer" class="text-link">Buka langsung di YouTube ↗</a>
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="evaluation">← Tahap 5: Evaluation</button>
+        <button class="btn btn-primary" data-target="dokumentasi">Lanjut ke Dokumentasi →</button>
+      </div>
+    </section>
+
+    <!-- 6. DOKUMENTASI -->
+    <section id="dokumentasi" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Arsip Visual Kegiatan</p>
+        <h1>Dokumentasi Lapangan</h1>
+      </div>
+
+      <div class="content-card">
+        <p>
+          Rangkaian dokumentasi kegiatan observasi, wawancara bersama jajaran guru PAI, hingga pelaksanaan implementasi media pembelajaran di SMPN 2 Margaasih. Klik pada foto untuk memperbesar tampilan.
+        </p>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-1.jpeg" alt="Dokumentasi Kegiatan 1" loading="lazy" /><figcaption>Dokumentasi 01</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-2.png" alt="Dokumentasi Kegiatan 2" loading="lazy" /><figcaption>Dokumentasi 02</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-3.png" alt="Dokumentasi Kegiatan 3" loading="lazy" /><figcaption>Dokumentasi 03</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-4.jpeg" alt="Dokumentasi Kegiatan 4" loading="lazy" /><figcaption>Dokumentasi 04</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-5.jpeg" alt="Dokumentasi Kegiatan 5" loading="lazy" /><figcaption>Dokumentasi 05</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-6.jpeg" alt="Dokumentasi Kegiatan 6" loading="lazy" /><figcaption>Dokumentasi 06</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-7.jpeg" alt="Dokumentasi Kegiatan 7" loading="lazy" /><figcaption>Dokumentasi 07</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-8.jpeg" alt="Dokumentasi Kegiatan 8" loading="lazy" /><figcaption>Dokumentasi 08</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-9.jpeg" alt="Dokumentasi Kegiatan 9" loading="lazy" /><figcaption>Dokumentasi 09</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-10.jpeg" alt="Dokumentasi Kegiatan 10" loading="lazy" /><figcaption>Dokumentasi 10</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-11.jpeg" alt="Dokumentasi Kegiatan 11" loading="lazy" /><figcaption>Dokumentasi 11</figcaption></figure>
+          <figure class="gallery-item"><img src="assets/dokumentasi/dok-12.jpeg" alt="Dokumentasi Kegiatan 12" loading="lazy" /><figcaption>Dokumentasi 12</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="wawancara">← Rekap Wawancara</button>
+        <button class="btn btn-primary" data-target="lampiran">Lanjut ke Lampiran →</button>
+      </div>
+    </section>
+
+    <!-- 7. LAMPIRAN (REKAMAN & TRANSKRIP WAWANCARA) -->
+    <section id="lampiran" class="page-section">
+      <div class="page-header">
+        <p class="eyebrow">Berkas Pendukung Autentik</p>
+        <h1>Lampiran Wawancara</h1>
+      </div>
+
+      <div class="two-col-grid">
+        <!-- Lampiran 1: Rekaman Audio -->
+        <div class="content-card">
+          <span class="badge-tag">Lampiran 01 • Audio Asli</span>
+          <h2>Rekaman Wawancara Lengkap</h2>
+          <p>
+            Rekaman suara asli sesi wawancara bersama Ibu Ami (Guru PAI Kelas 7), Ibu Yulian (Guru PAI Kelas 8), dan Ibu Santika (Guru PAI Kelas 9) di SMPN 2 Margaasih.
+          </p>
+          <div class="doc-preview-box">
+            <div class="doc-icon">MP3</div>
+            <div>
+              <strong>rekaman-wawancara.mp3</strong>
+              <p class="muted-small">Durasi 01:12:54 • Tersimpan di Google Drive</p>
+            </div>
+          </div>
+          <a href="https://drive.google.com/file/d/1pag2j7v1p0mrW60JEwqHytoUJ9w_Kmx9/view" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full">
+            Putar / Unduh Rekaman Audio (.mp3) ↗
+          </a>
+        </div>
+
+        <!-- Lampiran 2: Transkrip Wawancara -->
+        <div class="content-card">
+          <span class="badge-tag">Lampiran 02 • Dokumen Teks</span>
+          <h2>Transkrip Wawancara Terstruktur</h2>
+          <p>
+            Dokumen transkrip lengkap hasil wawancara (173 giliran bicara lengkap dengan penanda waktu/<em>timestamp</em> dan pemisahan pembicara) dalam format Microsoft Word (<code>.docx</code>).
+          </p>
+          <div class="doc-preview-box">
+            <div class="doc-icon">DOCX</div>
+            <div>
+              <strong>transkrip-wawancara.docx</strong>
+              <p class="muted-small">Transkrip Utuh • Interviewer & 3 Narasumber Guru PAI</p>
+            </div>
+          </div>
+          <a href="assets/dokumen/transkrip-wawancara.docx" download class="btn btn-primary btn-full">
+            Unduh Transkrip Wawancara (.docx)
+          </a>
+        </div>
+      </div>
+
+      <div class="section-nav-footer">
+        <button class="btn btn-outline" data-target="dokumentasi">← Dokumentasi</button>
+        <button class="btn btn-primary" data-target="dashboard">Kembali ke Dashboard ↑</button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p><strong>Indra Riskiah (2405011)</strong> — Program Studi Ilmu Pendidikan Agama Islam, Universitas Pendidikan Indonesia</p>
+      <p class="muted-small">Laporan Implementasi Media Pembelajaran Model ADDIE • SMPN 2 Margaasih</p>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL UNTUK FOTO DOKUMENTASI -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup Pratinjau">&times;</button>
+    <img src="" alt="Pratinjau Dokumentasi" id="lightboxImg" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
